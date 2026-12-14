@@ -1,0 +1,175 @@
+{
+    "report_title": "Talent Market Scout - Market Research Report",
+    "generated_at": "2026-12-14T12:59:31",
+    "hiring_request": {
+        "role": "Python Developer",
+        "location": "Hyderabad",
+        "experience": "2-4 years ",
+        "hiring_volume": 5
+    },
+    "search_summary": {
+        "api_reported_total_matches": 10000,
+        "records_fetched": 10,
+        "tool_selected": "search_job_market",
+        "tool_arguments": {
+            "experience": "2-4 years",
+            "location": "Hyderabad",
+            "role": "Python Developer"
+        }
+    },
+    "market_analysis": {
+        "market_summary": "Among the 10 analyzed postings for Hyderabad, only two are generic 'Python Developer' roles without clear experience bands, and none explicitly state a 2‑4 year requirement. The majority of Python‑related jobs are senior (4+ years) or QA‑focused. This suggests that while Python talent is in demand, opportunities for mid‑level (2‑4 years) developers may be limited or not clearly advertised in the sampled data.",
+        "demand_level": "Low (based on sample of 10 records, none explicitly match 2-4 years experience)",
+        "key_skills": [
+            "Python",
+            "FastAPI",
+            "React",
+            "Next.js",
+            "SQL",
+            "NoSQL",
+            "MongoDB",
+            "Microsoft Azure",
+            "Generative AI",
+            "Cloud‑native architectures",
+            "API development"
+        ],
+        "salary_insights": "Salary data is not provided in any of the analyzed records; therefore, no salary insights can be offered.",
+        "hiring_difficulty": "Potentially high – the limited sample shows few openings that explicitly target 2‑4 year Python developers in Hyderabad.",
+        "recommendations": [
+            "Broaden the search criteria to include junior‑senior hybrid roles that may accept 2‑4 year candidates even if senior language is used.",
+            "Engage directly with companies posting senior Python roles (e.g., Winfo Solutions, Xtglobal Infotech) to explore the possibility of mid‑level placements.",
+            "Leverage university hiring drives and coding bootcamps in Hyderabad to build a pipeline of 2‑4 year talent.",
+            "Consider upskilling candidates in high‑demand skills observed (FastAPI, Azure, Generative AI) to increase fit for senior‑leaning openings.",
+            "Use multiple sourcing channels (job boards, professional networks, employee referrals) given the apparent scarcity of clearly defined mid‑level roles."
+        ],
+        "evidence_notes": [
+            "Record 5 (Wisehire) is titled 'Python Developer' but does not specify required years of experience.",
+            "Record 9 (Zensar Technologies) is titled 'Python Developer' with no explicit experience requirement.",
+            "All other Python-related postings (records 1,4,7,8,10) specify senior or 4+ years experience, which exceeds the 2-4 year range.",
+            "Records 2,3 are non‑technical analyst roles; record 6 is a full‑stack role emphasizing Java; records 1,7,8 are senior positions."
+        ]
+    },
+    "job_postings": [
+        {
+            "job_id": "6afb96d18cd64b39a079c9e6_loc0",
+            "title": "Full Stack Python Developer - Senior Consultant",
+            "company": "Winfo Solutions",
+            "location": "Hyderabad, Telangana, India",
+            "description": "Winfo Solutions is hiring a Full Stack Python Developer - Senior Consultant in Hyderabad, TG, India. The role develops and maintains scalable web applications using Python and React.js, building backend services, APIs, and frontend applications. The position is based in Hyderabad, TG, India and requires 4–8 years of experience.",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://winfosolutions.keka.com/careers/jobdetails/138221",
+            "skills": []
+        },
+        {
+            "job_id": "6b10cfc07595ac57ac86370b_loc0",
+            "title": "Analyst - Talent Development",
+            "company": "Oaktree Capital Management",
+            "location": "Hyderabad, India",
+            "description": "The Talent Development and Diversity & Inclusion Analyst supports the Talent Development and Diversity & Inclusion team, which is based in Los Angeles, and serves as a core member of the Hyderabad HR team. The role supports client facing communications including responding to questionnaires and RFPs, prepares client facing presentations in PowerPoint, collects data across investment teams and portfolio companies, and builds analytical tools in Excel and Power BI. The position is based in…",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://oaktree.wd1.myworkdayjobs.com/Oaktree/job/Hyderabad/Analyst---Talent-Development--RFP--1-4-Years-_2026-634-1",
+            "skills": []
+        },
+        {
+            "job_id": "6b10cfa5b75f94e35909aa11_loc0",
+            "title": "Analyst - Talent Development",
+            "company": "Oaktree",
+            "location": "Hyderabad, India",
+            "description": "The Talent Development and Diversity & Inclusion Analyst supports the Talent Development and Diversity & Inclusion team, which is based in Los Angeles, and serves as a core member of the Hyderabad HR team. The role supports client facing communications including responding to questionnaires and RFPs, prepares client facing presentations in PowerPoint, collects data across investment teams and portfolio companies, and builds analytical tools in Excel and Power BI. The position is based in…",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://oaktree.wd1.myworkdayjobs.com/DirectApply/job/Hyderabad/Analyst---Talent-Development--RFP--1-4-Years-_2026-634",
+            "skills": []
+        },
+        {
+            "job_id": "6afcaddc09bbf4d5a85b5efa_loc0",
+            "title": "Senior Staff QA Engineer",
+            "company": "Marvell Software Solutions Israel",
+            "location": "Hyderabad, India",
+            "description": "The role sits within Marvell Software Solutions Israel and focuses on management subsystem and CXL, memory and interconnect technologies. You design and implement advanced automation frameworks, validate firmware for PCIe, CXL, memory controller products, and integrate quality processes into CI/CD pipelines. The position is based in Hyderabad and requires 4 to 10 Years of relevant experience in Design, develop, and maintain production-grade software systems using Python.",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Hyderabad/Senior-Staff-QA-Engineer--C-C----Python--CXL--PCIE-_2601104",
+            "skills": []
+        },
+        {
+            "job_id": "6afe0a40a76777f6f000fcb3_loc0",
+            "title": "Python Developer",
+            "company": "Wisehire",
+            "location": "Hyderabad, Telangana, India",
+            "description": "You will join the engineering team at Happening Design Studio Pvt Ltd in Hyderabad and collaborate with cross-functional teams to design, develop, and deploy scalable software solutions. You will design and develop high-quality software applications using Python and relevant frameworks, develop and maintain databases using SQL and NoSQL databases like MongoDB, and implement APIs using FastAPI and integrate with frontend frameworks like React and Next.js. This full-time on-site role is based in…",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://www.wisehire.in/careers/jobs/python-developer-d1186f90",
+            "skills": []
+        },
+        {
+            "job_id": "6b0ee0683d5e90a2c23b4338_loc0",
+            "title": "SDE 2 – Fullstack Specialist",
+            "company": "BU Consultants",
+            "location": "Hyderabad, Telangana, India",
+            "description": "The role is SDE 2 – FullstackSpecialist at BU Consultants in Hyderabad, Telangana, India. The role leads backend and full-stack development initiatives using Java and optionally Python, architects microservices, builds robust APIs, manages SQL and NoSQL databases, implements OAuth 2.0, enforces security standards, and develops on AWS. The posting requires 3+ years of experience and lists React, React Native, Java, AWS, DSA, OOPS, and system design for high-scale backend services as must-have…",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://jobs.pyjamahr.com/buconsultants/full-stack-developer",
+            "skills": []
+        },
+        {
+            "job_id": "6af90ddbaa3a0a87aa21a985_loc0",
+            "title": "Senior Python Developer",
+            "company": "Xtglobal Infotech",
+            "location": "Hyderabad, Telangana, India",
+            "description": "The role is a Senior Python Developer at Xtglobal Infotech in Hyderabad, Telangana, India, joining the development team. The candidate designs, develops, and maintains enterprise-grade applications using Python, develops and integrates RESTful/SOAP Web Services, writes PL/SQL queries, and designs Jasper Reports. The position is full-time with shift hours from 7 PM to 4 AM IST (US Central Shift Hours).",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://xtglobal.zohorecruit.in/jobs/Careers/172414000003417164/Senior-Python-Developer?source=CareerSite",
+            "skills": []
+        },
+        {
+            "job_id": "6afd04040fe761fbc7739332_loc0",
+            "title": "Senior Python Developer - Lead",
+            "company": "Xtglobal Infotech",
+            "location": "Hyderabad, Telangana, India",
+            "description": "Xtglobal Infotech is hiring a Senior Python Developer - Lead in Hyderabad / Vizag, Telangana, India, with a UK shift of 2-11 PM IST and WFO once a week. The role involves building, maintaining, and improving the backend and front end of a web application using Python and Flask, while working closely with UX/UI designers and cross-functional teams. The client wants to hire a lead Python candidate first and then 2 developers, with 3 openings available.",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://xtglobal.zohorecruit.in/jobs/Careers/172414000001088023/Senior-Python-Developer-Lead?source=CareerSite",
+            "skills": []
+        },
+        {
+            "job_id": "6b020712dc992ea18a14ade8_loc0",
+            "title": "Python Developer",
+            "company": "Zensar Technologies",
+            "location": "Hyderabad, Telangana, India",
+            "description": "This role is a Software Engineer at Zensar Technologies in Hyderabad, Telangana, India, supporting and building Generative AI and agentic AI solutions on Microsoft Azure. The candidate builds production-grade AI applications using the Microsoft Agent Framework, modern backend engineering practices, and secure cloud-native architectures. The role involves independently building end-to-end Business process automation solutions across Web, API, Database, Excel, PDF, and Desktop applications using…",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/151876_2",
+            "skills": []
+        },
+        {
+            "job_id": "6afe0c81aff709053994551d_loc0",
+            "title": "Python Developer",
+            "company": "Teamquest",
+            "location": "Hyderabad, India",
+            "description": "TeamQuest Consultant Pvt Ltd. is hiring a Python Developer for Tech Mahindra @ Hyderabad. The role involves hands-on experience on Python & javascript development projects, debugging and writing scalable new scripts using Python, Javascript, and any Unix operating system, and API Integration. The position is located in Hyderabad and requires 7-8+ years delivery experience in Python scripting.",
+            "min_salary": null,
+            "max_salary": null,
+            "salary_currency": null,
+            "apply_link": "https://teamquest.in/jobs/python-developer-tech-mahindra-hyderabad/",
+            "skills": []
+        }
+    ],
+    "errors": []
+}
